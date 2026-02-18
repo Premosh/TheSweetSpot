@@ -1,0 +1,38 @@
+.navbar-brand-custom {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #d50404 !important;
+}
+
+.nav-link-custom {
+  color: #666 !important;
+  margin-left: 1.5rem;
+  font-size: 1rem;
+}
+
+.nav-link-custom:hover {
+  color: #ff8c00 !important;
+}
+
+.login-register-btn {
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-left: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-register-btn:hover {
+  background-color: #b80202;
+}
+
+.navbar-logo {
+  height: 60px;
+  margin-right: 10px;
+}

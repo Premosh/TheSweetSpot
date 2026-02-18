@@ -1,0 +1,97 @@
+/* Page background */
+.signup-wrapper {
+  min-height: 100vh;
+  background: #ffffff;
+  padding: 30px 15px;
+}
+
+/* Smaller container feel */
+.signup-card {
+  border-radius: 12px;
+  background: #fff;
+  max-width: 520px;
+  margin: auto;
+}
+
+/* Reduce card padding */
+.signup-card .card-body {
+  padding: 20px 28px !important;
+}
+
+/* Inputs */
+.signup-card .form-control {
+  height: 48px;
+  border-radius: 6px;
+  box-shadow: none !important;
+}
+
+/* Input icons */
+.signup-card .input-group-text {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+}
+
+/* Password eye toggle */
+.password-toggle {
+  height: 48px;
+  background: #f8f9fa;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+}
+
+.password-toggle i {
+  font-size: 18px;
+  color: #333;
+}
+
+/* Button */
+.signup-btn {
+  background: #ff0000;
+  color: white;
+  height: 52px;
+  border-radius: 40px;
+  font-size: 20px;
+  border: none;
+  transition: 0.2s;
+}
+
+.signup-btn:hover {
+  background: #b80202;
+}
+
+/* Links */
+.text-purple {
+  color: #a855f7;
+  cursor: pointer;
+}
+
+/* Toast above everything */
+.Toastify__toast-container {
+  z-index: 9999;
+}
+/* 1. Remove the border from the eye toggle container */
+.signup-card .password-toggle {
+  border: none !important;
+  border-left: none !important;
+  background-color: #f8f9fa !important; /* Matches your bg-light */
+}
+
+/* 2. Remove the blue/black outline when clicking */
+.signup-card .form-control:focus,
+.signup-card .password-toggle:focus,
+.signup-card .input-group:focus-within {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* 3. Ensure the group looks like one solid piece */
+.signup-card .input-group {
+  border: none !important;
+  border-radius: 6px;
+  overflow: hidden; /* This clips any internal sharp corners */
+}
